@@ -1,0 +1,13 @@
+[package]
+name = "fractaldrift"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "=0.4.13"
+
+[package.metadata.android]
+target_sdk_version = 29
+
+[profile.dev]
+opt-level = 3
